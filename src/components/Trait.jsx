@@ -18,8 +18,8 @@ export default function Trait({name, data, callback}) {
 	}
 
 	return (
-		<div class="flex">
-			<p class="flex-4">{name}</p>
+		<div className="flex">
+			<p className="flex-4">{name}</p>
 			{createDots()}
 		</div>
 	)

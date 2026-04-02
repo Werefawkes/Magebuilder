@@ -7,7 +7,7 @@ export default function Dot({filled, index, clickCallback}) {
 
 	return (
 		<button onClick={() => clickCallback(index)}>
-			<svg class={svgclass}>
+			<svg className={svgclass}>
 				<circle r="10" cx="12" cy="12" stroke="black" strokeWidth="2"/>
 			</svg>
 		</button>
