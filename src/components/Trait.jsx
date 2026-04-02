@@ -1,12 +1,12 @@
-import { useCallback, useState } from "react"
+import { useState } from "react"
 import Dot from "./Dot"
 
-export default function Trait({name, data}) {
-	const [dotCount, setDotCount] = useState(3);
+export default function Trait({name, data, callback}) {
+
+	var dotCount = data[name]
 	
 	function clickhandler(newDotCount) {
-		setDotCount(newDotCount)
-		data[name] = newDotCount
+		callback(name, newDotCount)
 	}
 
 	const rows = []
